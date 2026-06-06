@@ -1,0 +1,4 @@
+# Core scaffold uses only the Python standard library.
+# Visualisation and benchmark plotting will use:
+matplotlib>=3.6
+numpy>=1.24
